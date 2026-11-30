@@ -53,9 +53,10 @@ async def _require_login(request, call_next):
 app.add_middleware(GZipMiddleware, minimum_size=1000)  # JSON на сотні КБ стискається в 5–10 разів
 
 
-# Безпечний перезапуск без прав адміністратора: scripts\restart.bat спершу перевіряє, що код
+# Безпечний перезапуск без прав адміністратора: scripts/restart.py спершу перевіряє, що код
 # імпортується, потім створює .restart-api у корені репозиторію; сервер помічає файл за 2 с,
-# видаляє його й завершується, а цикл у start.bat (його тримає starter) запускає сервер знову.
+# видаляє його й завершується з кодом 0, а M1 Control (restart_policy=always) або цикл
+# у `python start.py` запускає сервер знову.
 RESTART_FLAG = ROOT.parent / ".restart-api"
 
 
