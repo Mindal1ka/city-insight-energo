@@ -280,7 +280,7 @@ npm run dev                     # http://localhost:5173, API — на :8000
 - ☑ README: проблема й користувач, кейс і вимоги за ID, набори з посиланнями, архітектура, запуск, обмеження, ШІ-інструменти
 - ☑ Методика: [METHODOLOGY.md](METHODOLOGY.md)
 - ☑ Працюючий прототип: https://pl.mindal1ka.com + локальний запуск (розділ 7)
-- ☑ Презентація ≤ 10 слайдів у PDF: [docs/presentation/Insight-Tool-presentation.pdf](docs/presentation/Insight-Tool-presentation.pdf)
+- ☑ Презентація ≤ 10 слайдів у PDF: [docs/presentation/Insight-pitch.pdf](docs/presentation/Insight-pitch.pdf)
 - ☐ Демо-відео ≤ 3 хв (сценарій — [docs/DEMO_SCRIPT.md](docs/DEMO_SCRIPT.md))
 - ☑ Форма «Дефекти даних»: [`data-defects.csv`](data-defects.csv) у корені
 
